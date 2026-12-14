@@ -12,7 +12,11 @@ draft: false
 |     |
 | booking > | italy: aa@3d-agency.it
 |     |
-| 12.20.2026 | Panorama Bar w/ Antal b2b - Berlin - DE
+| 02.06.2027 | Hunchin All Night x Astin - Barcelona - ES
+|     |
+| 01.01.2027 | NYD x Shelter w/ Ryan Elliott b2b - Amsterdam - NL
+|     |
+| 12.31.2026 | NYE x The Casue - London - UK
 |     |
 | 12.18.2026 | All Night Long x Lofi w/ Antal b2b - Amsterdam - NL
 |     |
